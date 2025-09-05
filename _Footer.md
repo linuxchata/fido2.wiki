@@ -1,0 +1,1 @@
+FIDO® and FIDO2® are trademarks of FIDO Alliance, Inc.
