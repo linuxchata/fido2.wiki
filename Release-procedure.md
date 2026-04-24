@@ -1,5 +1,3 @@
-# Release Guide
-
 This document outlines the procedure for preparing and executing a new release of the Shark WebAuthn packages.
 
 ## Preparing the release branch
